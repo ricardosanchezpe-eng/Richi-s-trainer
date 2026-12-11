@@ -1,2 +1,134 @@
-<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#101813"><link rel="manifest" href="manifest.json"><link rel="apple-touch-icon" href="icon.png"><title>Richi’s Trainer</title><style>
-*{box-sizing:border-box}body{margin:0;background:#101813;color:#edf4e9;font:16px -apple-system,BlinkMacSystemFont,Arial,sans-serif}main,header{max-width:680px;margin:auto;padding:16px}header{display:flex;align-items:center;gap:12px}header img{width:58px;border-radius:15px}h1{font-size:23px;margin:0}h2{font-size:24px;margin:8px 0 16px}h3{margin:0 0 10px}small,.muted{color:#a7b9ac}section{background:#1b2820;border:1px solid #304136;border-radius:18px;padding:16px;margin:12px 0}button,input,select,textarea{font:inherit;border-radius:10px;padding:12px;border:1px solid #43584a;background:#26382d;color:#fff;min-width:0}button{cursor:pointer;font-weight:650}button.primary{background:#c9ef63;color:#17220d;border:0}button.danger{color:#ffb1a9}button:disabled{opacity:.4}label{display:block;color:#b9c9bd;font-size:13px;margin:8px 0 4px}input,select,textarea{width:100%}textarea{min-height:70px} .row{display:flex;gap:8px;align-items:center;flex-wrap:wrap}.row>*{flex:1}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.stat{background:#26382d;padding:12px;border-radius:12px}.stat b{display:block;font-size:26px;color:#c9ef63}.days{display:grid;grid-template-columns:repeat(7,1fr);gap:6px}.day{text-align:center;background:#29392e;padding:9px 0;border-radius:8px;font-size:13px}.done{background:#c9ef63;color:#14220b}.bar{height:9px;background:#35463a;border-radius:8px;overflow:hidden}.bar i{display:block;background:#c9ef63;height:100%}nav{position:sticky;bottom:0;background:#142019ee;display:flex;justify-content:center;gap:3px;padding:8px 4px calc(8px + env(safe-area-inset-bottom));border-top:1px solid #43584a}nav button{font-size:12px;padding:12px 7px;background:none;border:0}nav button.active{color:#c9ef63}main{min-height:75vh}p{line-height:1.45}svg{width:100%;max-height:300px}.wide{width:100%;margin-top:8px}.set{display:grid;grid-template-columns:25px 1fr 1fr 1fr 38px;gap:5px;align-items:center;margin:6px 0}.set input{padding:9px 4px;text-align:center}.set button{padding:9px 4px}.tag{color:#c9ef63;font-size:12px;letter-spacing:1px}.warning{color:#ffb69e}details{margin:10px 0}summary{cursor:pointer;color:#c9ef63}a{color:#c9ef63}.sporticon{font-size:13px;margin-left:4px;vertical-align:middle}.exercise-head{display:flex;align-items:center;gap:12px;margin-bottom:8px}.exercise-head h3{margin:0 0 4px}.art-button{flex:0 0 100px;padding:0;border:1px solid #426653;background:#15352a;overflow:hidden}.exercise-art{display:block;width:100%;height:auto}.exercise-art.large{max-height:360px}.alt-strip{display:flex;overflow-x:auto;gap:8px;margin:8px 0}.alt-strip button{flex:0 0 105px;padding:5px}.alt-strip small{display:block;font-size:11px}dialog{background:#1b2820;color:#edf4e9;border:1px solid #426653;border-radius:20px;width:min(92vw,480px);padding:20px}dialog::backdrop{background:#000b}.close-art{float:right}body{background:#0d1914}section{background:#14271e;border-color:#304b3b}button.primary{background:#c5f477}nav{z-index:2}</style></head><body><header><img src="icon.png" alt="Logo"><div><h1>Richi’s Trainer</h1><small>STRONG FOR LIFE · v1.2</small></div></header><main id="app"></main><nav id="nav"></nav><dialog id="visualDialog"></dialog><script src="app.js"></script></body></html>
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#081a15"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="Richi’s Trainer"><link rel="manifest" href="manifest.json"><link rel="apple-touch-icon" href="icon-192.png"><title>Richi’s Trainer</title><style>
+*{box-sizing:border-box}body{margin:0;background:#101813;color:#edf4e9;font:16px -apple-system,BlinkMacSystemFont,Arial,sans-serif}main,header{max-width:680px;margin:auto;padding:16px}header{display:flex;align-items:center;gap:12px}header img{width:58px;border-radius:15px}h1{font-size:23px;margin:0}h2{font-size:24px;margin:8px 0 16px}h3{margin:0 0 10px}small,.muted{color:#a7b9ac}section{background:#1b2820;border:1px solid #304136;border-radius:18px;padding:16px;margin:12px 0}button,input,select,textarea{font:inherit;border-radius:10px;padding:12px;border:1px solid #43584a;background:#26382d;color:#fff;min-width:0}button{cursor:pointer;font-weight:650}button.primary{background:#c9ef63;color:#17220d;border:0}button.danger{color:#ffb1a9}button:disabled{opacity:.4}label{display:block;color:#b9c9bd;font-size:13px;margin:8px 0 4px}input,select,textarea{width:100%}textarea{min-height:70px} .row{display:flex;gap:8px;align-items:center;flex-wrap:wrap}.row>*{flex:1}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.stat{background:#26382d;padding:12px;border-radius:12px}.stat b{display:block;font-size:26px;color:#c9ef63}.days{display:grid;grid-template-columns:repeat(7,1fr);gap:6px}.day{text-align:center;background:#29392e;padding:9px 0;border-radius:8px;font-size:13px}.done{background:#c9ef63;color:#14220b}.bar{height:9px;background:#35463a;border-radius:8px;overflow:hidden}.bar i{display:block;background:#c9ef63;height:100%}nav{position:sticky;bottom:0;background:#142019ee;display:flex;justify-content:center;gap:3px;padding:8px 4px calc(8px + env(safe-area-inset-bottom));border-top:1px solid #43584a}nav button{font-size:12px;padding:12px 7px;background:none;border:0}nav button.active{color:#c9ef63}main{min-height:75vh}p{line-height:1.45}svg{width:100%;max-height:300px}.wide{width:100%;margin-top:8px}.set{display:grid;grid-template-columns:25px 1fr 1fr 1fr 38px;gap:5px;align-items:center;margin:6px 0}.set input{padding:9px 4px;text-align:center}.set button{padding:9px 4px}.tag{color:#c9ef63;font-size:12px;letter-spacing:1px}.warning{color:#ffb69e}details{margin:10px 0}summary{cursor:pointer;color:#c9ef63}a{color:#c9ef63}.sporticon{font-size:13px;margin-left:4px;vertical-align:middle}.exercise-head{display:flex;align-items:center;gap:12px;margin-bottom:8px}.exercise-head h3{margin:0 0 4px}.art-button{flex:0 0 100px;padding:0;border:1px solid #426653;background:#15352a;overflow:hidden}.exercise-art{display:block;width:100%;height:auto}.exercise-art.large{max-height:360px}.alt-strip{display:flex;overflow-x:auto;gap:8px;margin:8px 0}.alt-strip button{flex:0 0 105px;padding:5px}.alt-strip small{display:block;font-size:11px}dialog{background:#1b2820;color:#edf4e9;border:1px solid #426653;border-radius:20px;width:min(92vw,480px);padding:20px}dialog::backdrop{background:#000b}.close-art{float:right}body{background:#0d1914}section{background:#14271e;border-color:#304b3b}button.primary{background:#c5f477}nav{z-index:2}body{background:#071914;color:#f1f5ed}header{padding-top:max(14px,env(safe-area-inset-top));border-bottom:1px solid #28483b}header img{width:66px}section{background:linear-gradient(145deg,#102b22,#0d211a);border-color:#355447;border-radius:16px}h2{letter-spacing:-.6px}h3{letter-spacing:-.25px}.art-button{flex-basis:108px;border-color:#416653;background:#09271d;border-radius:13px}.comic{aspect-ratio:1;object-fit:contain}.comic.large{width:100%;max-height:340px;object-fit:contain;border-radius:14px}.schematic-wrap{position:relative}.schematic-wrap span{display:block;font-size:8px;letter-spacing:1px;color:#a8b8ac;text-align:center;padding:2px}.library-card{padding:9px 12px;margin:7px 0}.library-card .exercise-head{margin:0}.library-card .art-button{flex-basis:90px}.library-card .exercise-head h3{font-size:17px}.library-more{margin:5px 0 0 102px}.library-more summary{font-size:12px}.exercise-head>div{min-width:0}nav{background:#091e17f5;border-color:#355447}nav button.active{background:#183c2b;border-radius:12px;color:#c5f477}button,input,select,textarea{background:#142c23;border-color:#3a594b}dialog{background:#0d241b}button:focus-visible{outline:2px solid #c5f477}body{background:#071914}main{padding-bottom:30px}.search-row{display:flex;gap:8px;margin:16px 0 10px}.search-row button{flex:0 0 48px}.chips{display:flex;gap:7px;overflow-x:auto;padding:5px 0 10px;scrollbar-width:none}.chips button{white-space:nowrap;border-radius:30px;padding:8px 14px;font-size:14px}.selected{background:#c5f477!important;color:#102619!important}.library-entry{display:flex;width:100%;align-items:center;text-align:left;gap:12px;padding:5px 9px;margin:7px 0;background:linear-gradient(110deg,#102b22,#0a1e17);border-radius:14px;min-height:84px}.entry-art{flex:0 0 88px;border-radius:10px;overflow:hidden;background:#09271d}.entry-art img{height:78px;object-fit:contain}.entry-text{flex:1;min-width:0}.entry-text b,.entry-text small{display:block}.entry-text small{font-weight:400;margin-top:5px}.entry-sports{display:flex;flex-wrap:wrap;max-width:60px}.chev{font-size:24px}.detail-top{display:flex;align-items:center;gap:8px;margin-bottom:12px}.detail-top h2{flex:1;margin:0;font-size:21px}.detail-top button{font-size:23px;padding:5px 12px}.detail-hero{display:grid;grid-template-columns:2fr 1fr;gap:8px}.detail-hero>div{border:1px solid #355447;border-radius:14px;background:#102b22;display:flex;align-items:center;overflow:hidden}.detail-hero svg{width:100%}.detail-hero .comic{width:100%}.muscle-info{display:grid;gap:6px;padding:12px}.detail-tabs{display:flex;gap:3px;overflow:auto}.detail-tabs button{flex:1;padding:10px 6px;font-size:12px}.detail-content{padding:10px 0}.detail-option{display:flex;align-items:center;gap:12px;width:100%;text-align:left;margin:6px 0}.detail-option img,.detail-option .schematic-wrap{width:65px}.nav-symbol{display:block;font-size:23px;line-height:1.2;margin-bottom:4px}nav button{flex:1;max-width:130px}dialog{max-height:90dvh;overflow:auto;width:min(96vw,540px)}@media(max-width:400px){.entry-art{flex-basis:70px}.entry-text b{font-size:15px}.entry-sports{max-width:38px}.library-entry{gap:7px}.detail-top h2{font-size:18px}}:root{color-scheme:dark;--accent:#caff90;--deep:#081a15;--surface:#102820;--border:#345147;--text:#f2f7f1;--muted:#b8cfc4}
+body{background:var(--deep);color:var(--text);min-height:100dvh}
+header{border:0} header small{font-weight:550}
+button,input,textarea,select{background:var(--surface);border-color:var(--border)}
+button.primary,.selected{background:var(--accent)!important;color:#14251e!important}
+button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+small,.muted{color:var(--muted)}
+nav{background:#0b211bf7;border-color:#264336;bottom:0}
+nav button{display:flex;flex-direction:column;align-items:center;gap:4px;padding:8px 3px;white-space:nowrap;min-width:0}
+nav button.active{color:var(--accent);background:#17362a}
+.ui-icon{display:inline-block;width:23px;height:23px;flex-shrink:0;vertical-align:middle}
+.sporticon{margin:0;display:inline-flex}
+.sport-mark{width:24px;height:24px;flex-shrink:0;vertical-align:middle}
+.sport-choice h3{display:flex;align-items:center;gap:10px}
+.icon-btn{display:inline-grid;place-items:center;min-width:44px;min-height:44px;padding:8px}
+body[data-tab=library]>header{display:none}
+body[data-tab=library]>main{max-width:none;padding:0;min-height:calc(100dvh - 70px)}
+.library-left{padding:max(15px,env(safe-area-inset-top)) 16px 16px;min-width:0}
+.library-heading{display:flex;align-items:center;gap:16px;margin:6px 0 16px}
+.library-heading h2{margin:0 0 3px;font-size:clamp(20px,2.4vw,36px);line-height:1.04}
+.library-heading small{font-size:clamp(13px,1.3vw,20px)}
+.brand{display:flex;align-items:center;gap:9px;white-space:nowrap}
+.brand img{width:56px;border-radius:12px}
+.brand b{line-height:.98;font-weight:850;font-style:italic;font-size:22px;display:none}
+.brand em{display:block;color:var(--accent)}
+.search-row{gap:9px}
+.search-box{position:relative;flex:1;min-width:0}
+.search-box>.ui-icon{position:absolute;left:13px;top:50%;transform:translateY(-50%);pointer-events:none;color:#c1d5ca}
+.search-box>input{padding-left:44px;height:51px;border-radius:17px}
+.search-row button{flex:0 0 48px;border-radius:15px}
+.chips{gap:9px;padding-bottom:12px}
+.chips button{font-weight:550;background:#0d231c;font-size:15px;padding:9px 15px}
+.library-entry{background:linear-gradient(100deg,#12362a,#0d241c 34%);border:1px solid #28483d;gap:15px;padding:0 13px 0 0;border-radius:17px;margin:0 0 9px;min-height:84px;overflow:hidden}
+.library-entry:hover{border-color:#688e7c}
+.library-entry[aria-current=true]{border-color:var(--accent);box-shadow:inset 0 0 0 1px var(--accent)}
+.entry-art{flex-basis:108px;align-self:stretch;border-radius:15px;display:grid;place-items:center;min-height:76px;background:#11382c}
+.entry-art img,.entry-art .drawn{width:100%;height:84px;object-fit:contain;display:block}
+.entry-text b{font-size:clamp(16px,1.8vw,27px);line-height:1.05;letter-spacing:-.025em}
+.entry-text small{font-size:clamp(13px,1.36vw,20px);line-height:1.14;margin-top:6px}
+.entry-sports{gap:5px;max-width:none;flex-wrap:nowrap}
+.entry-sports .sport-mark{width:clamp(16px,2.4vw,29px);height:auto}
+.library-entry>.ui-icon{width:19px;height:19px}
+#detailPane{display:none}
+.detail-top{gap:10px}
+.detail-top h2{font-size:clamp(22px,2.65vw,42px)}
+.detail-top .icon-btn{background:transparent;border:0}
+.detail-top .ui-icon{width:28px;height:28px}
+.heart.favorite{color:var(--accent)}
+.heart.favorite .ui-icon{fill:currentColor}
+.detail-hero{grid-template-columns: minmax(0,2.22fr) minmax(0,1fr);gap:10px}
+.detail-hero>div{justify-content:center;min-height:130px;aspect-ratio:auto;background:radial-gradient(ellipse at 42% 60%,#173b30,#102720)}
+.detail-hero .exercise-art{width:100%;height:auto;max-height:300px;object-fit:contain}
+.detail-hero>div+div{padding:7px}
+.sports-line{display:flex;align-items:center;flex-wrap:wrap;gap:7px;font-size:14px;margin:13px 0;color:var(--muted)}
+.sports-line>span{display:flex;align-items:center;gap:5px;padding:4px 10px;border:1px solid #577f60;border-radius:24px;color:var(--text)}
+.sports-line .sport-mark{width:19px;height:19px}
+.muscle-info{display:grid;grid-template-columns:1fr 1fr;gap:13px;margin:12px 0}
+.muscle-info div+div{border-left:1px solid #38594e;padding-left:13px}
+.muscle-info small,.muscle-info b{display:block;line-height:1.35}
+.muscle-info b{font-weight:600;font-size:14px;margin-top:3px}
+.swatch{width:9px;height:9px;border-radius:50%;display:inline-block;margin-right:6px}
+.main-muscle{background:#f47755}.secondary-muscle{background:#65b9ac}.stretch{background:#d8dc72}
+.detail-box{padding:0;overflow:hidden;background:linear-gradient(130deg,#102b22,#11271f)}
+.detail-tabs{gap:0;border-bottom:1px solid #345147}
+.detail-tabs button{min-height:45px;padding:8px 6px;border:0;border-radius:0;background:transparent;font-size:clamp(13px,1.4vw,19px);font-weight:550;white-space:nowrap}
+.detail-tabs button.selected{background:#163328!important;color:var(--accent)!important;box-shadow:inset 0 -3px var(--accent)}
+.detail-content{padding:13px}
+.detail-content h3{margin:12px 0}
+.detail-content p{margin:7px 0}
+.steps{padding:0;margin:0;list-style:none;counter-reset:guide;display:grid;gap:11px}
+.steps li{display:grid;grid-template-columns:27px 1fr;gap:10px;align-items:start;counter-increment:guide;line-height:1.36}
+.steps li:before{content:counter(guide);background:var(--accent);color:#15281d;border-radius:50%;width:26px;height:26px;display:grid;place-items:center;font-size:13px;font-weight:bold}
+.tech-tip{color:#d8e6ab}
+.detail-option svg.exercise-art,.detail-option img.exercise-art{width:70px;flex:0 0 70px;height:56px;object-fit:contain}
+.detail-option span{line-height:1.2}
+.detail-content textarea{margin-bottom:8px}
+#visualDialog{padding:17px;max-height:calc(100dvh - 20px)}
+.empty-results{padding:20px 4px}
+.legacy-art{padding:12px;font-size:12px}
+@media(min-width:1000px){
+  .library-layout{display:grid;grid-template-columns:1fr 1fr;height:calc(100dvh - 70px);max-width:1760px;margin:auto}
+  .library-left,#detailPane{overflow:auto;overscroll-behavior:contain}
+  .library-left{border-right:1px solid #2e473e;padding:22px clamp(16px,1.6vw,32px)}
+  .library-heading{gap:clamp(15px,2.2vw,40px);margin:14px 0 20px}
+  .brand img{width:clamp(53px,5.3vw,85px)}
+  .brand b{display:block;font-size:clamp(20px,1.8vw,33px)}
+  .search-row{margin-bottom:14px}
+  .search-box>input{height:55px;font-size:19px}
+  .chips{margin-bottom:9px}
+  .entry-art{flex-basis:clamp(111px,11vw,175px)}
+  .entry-art img,.entry-art .drawn{height:clamp(80px,9vh,112px)}
+  #detailPane{display:block;padding:28px clamp(17px,1.6vw,32px) 25px}
+  .detail-hero>div{min-height:220px}
+  .muscle-info b{font-size:16px}
+  body[data-tab=library]>nav{position:fixed;left:0;bottom:0;width:50%;height:70px}
+}
+@media(max-width:420px){
+  .library-left{padding-left:12px;padding-right:12px}
+  .entry-art{flex-basis:82px}
+  .entry-art img,.entry-art .drawn{height:77px}
+  .library-entry{min-height:77px;gap:8px;padding-right:8px}
+  .entry-sports{gap:2px}
+  .library-entry>.ui-icon{width:15px}
+  .detail-tabs button{font-size:12px}
+  .sports-line>span{padding:3px 7px}
+}
+body{padding-bottom:calc(65px + env(safe-area-inset-bottom))}
+nav{position:fixed;left:0;right:0;z-index:3;min-height:62px}
+body[data-tab=library]>main{min-height:calc(100dvh - 65px)}
+.detail-hero .comic{aspect-ratio:auto}
+.detail-hero .comic.large{border-radius:0}
+.exercise-art.drawn{object-fit:contain}
+@media(min-width:1000px){body[data-tab=library]{padding-bottom:0}body[data-tab=library]>nav{right:auto}}
+@media(max-width:600px){
+  #visualDialog{width:100%;height:100%;max-width:none;max-height:100dvh;margin:0;padding:max(15px,env(safe-area-inset-top)) 14px calc(16px + env(safe-area-inset-bottom));border:0;border-radius:0;background:#0a2019}
+}
+
+.chips button{flex:0 0 auto}
+.exercise-summary{margin:8px 0 12px;color:#e0eae3}
+@media(min-width:1000px){
+  .library-layout{height:calc(100dvh - clamp(70px,8.6vh,92px))}
+  body[data-tab=library]>main{min-height:0}
+  body[data-tab=library]>nav{height:clamp(70px,8.6vh,92px)}
+  .library-left{padding-top:27px}
+  .chips{margin-bottom:15px}
+  #detailPane{padding-top:42px}
+  .steps li{font-size:clamp(16px,1.3vw,20px)}
+  .detail-content{padding:16px}
+  .sports-line{font-size:clamp(15px,1.2vw,19px);gap:10px}
+  .sports-line>span{padding:5px 13px}
+  .entry-art img{background:#071d16}
+}
+</style></head><body><header><img src="icon.png" alt="Logo"><div><h1>Richi’s Trainer</h1><small>v1.5 · Complete Edition</small></div></header><main id="app"></main><nav id="nav" aria-label="Navegación principal"></nav><dialog id="visualDialog" aria-label="Ficha del ejercicio"></dialog><script src="app.js"></script></body></html>
