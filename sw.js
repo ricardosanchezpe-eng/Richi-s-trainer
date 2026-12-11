@@ -1,4 +1,4 @@
-const CACHE = 'richis-shell-v1.9.0';
+const CACHE = 'richis-shell-v2.3.0';
 const ROOT = new URL('./', self.location);
 const ASSETS = ['index.html', 'app.js', 'manifest.json', 'icon.png', 'icon-192.png', 'icon-512.png'];
 const assetURLs = ASSETS.map(file => new URL(file, ROOT).href);
