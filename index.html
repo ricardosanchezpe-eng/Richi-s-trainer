@@ -131,4 +131,92 @@ body[data-tab=library]>main{min-height:calc(100dvh - 65px)}
   .sports-line>span{padding:5px 13px}
   .entry-art img{background:#071d16}
 }
-</style></head><body><header><img src="icon.png" alt="Logo"><div><h1>Richi’s Trainer</h1><small>v1.5 · Complete Edition</small></div></header><main id="app"></main><nav id="nav" aria-label="Navegación principal"></nav><dialog id="visualDialog" aria-label="Ficha del ejercicio"></dialog><script src="app.js"></script></body></html>
+body[data-tab=home] #app{max-width:900px;margin-inline:auto}
+.dashboard{display:grid;gap:14px}
+.dashboard section{margin:0}
+.session-card{background:radial-gradient(ellipse at 86% 16%,#204c37,transparent 58%),linear-gradient(145deg,#132c21,#0c2018);border-color:#42694a}
+.session-head{display:grid;grid-template-columns:1.15fr 1fr;align-items:center;min-height:145px;position:relative;overflow:hidden}
+.session-copy{z-index:1}
+.session-kicker{font-size:.75rem;letter-spacing:.105em;text-transform:uppercase;color:#bdea9b;font-weight:700}
+.session-copy h2{font-size:clamp(1.65rem,5vw,3rem);line-height:1.05;margin:.35rem 0}
+.session-copy p{color:#c1ddcf;margin:.45rem 0 .7rem}
+.session-mascot{height:clamp(120px,24vw,220px);min-width:0;position:relative}
+.session-mascot .exercise-art.large{position:absolute;inset:0;height:100%;width:100%;max-height:100%;object-fit:contain;border-radius:12px;background:#0b211a}
+.session-controls{display:grid;grid-template-columns:1fr 1fr 1.3fr;gap:8px;margin:.45rem 0}
+.session-controls select{width:100%;margin-top:4px;padding-inline:8px;text-overflow:ellipsis}
+.session-controls label{font-size:.75rem;color:#c7e0d1;min-width:0}
+.session-controls.readiness{grid-template-columns:1fr 1fr}
+.session-alternate{background:#152e23;color:#cbe1d2}
+.last-set{display:flex;flex-direction:column;gap:6px;border-top:1px solid #335744;padding-top:12px;margin-top:12px;font-size:.9rem}
+.dash-heading{display:flex;align-items:baseline;justify-content:space-between;gap:8px;margin-bottom:8px}
+.dash-heading h3{margin:0}
+.dash-heading span{font-size:.76rem;color:#bfea9b;text-align:right}
+.week-meter{height:6px;border-radius:20px;background:#284e3d;margin:9px 0 6px;overflow:hidden}
+.week-meter span{display:block;height:100%;background:#c9f39d;border-radius:inherit}
+.week-grid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px;margin-top:12px}
+.week-day{display:grid;justify-items:center;gap:5px;border:1px solid #2f4d43;background:#0d231a;border-radius:10px;padding:7px 1px;min-width:0}
+.week-day.today{border-color:#a6d77c}
+.week-marks{display:flex;flex-wrap:wrap;justify-content:center;align-content:center;gap:2px;min-height:24px;color:#c8f49f}
+.week-marks svg{width:15px;height:15px;display:block}
+.anatomy-map{width:100%;max-width:265px;display:block;margin:auto;overflow:visible}
+.map-body{fill:#294f44;stroke:#84a89a;stroke-width:.7}
+.map-base-line{stroke:#4a7768;stroke-width:.48}
+.map-region{stroke:#17362c;stroke-width:.44;stroke-linejoin:round}
+.map-region.map-inactive{fill:#376456}
+.map-region.main-muscle{fill:#ff805e}
+.map-region.secondary-muscle{fill:#60c5b5}
+.map-region.stretch{fill:#e2d876}
+.map-region.week-muscle,.swatch.week-muscle{fill:#c5f093;background:#c5f093}
+.map-region[role=button]{cursor:pointer}
+.map-region.muscle-selected,.map-region[role=button]:focus-visible{stroke:#f6fff1;stroke-width:.9;filter:drop-shadow(0 0 1px #fff)}
+.map-detail-lines{fill:none;stroke:#bcd8cd;stroke-width:.36;opacity:.56;pointer-events:none}
+.map-view-label{fill:#c1d5ca;text-anchor:middle;font-size:6px}
+.map-readout{display:block;text-align:center;color:#e3f6eb;padding:6px 0 10px;min-height:34px}
+.dash-map details{margin-top:12px}
+.map-date{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:6px 0}
+.map-date button,.muscle-name{border:1px solid #3c6351;color:#e2f0e8;background:#183c30;padding:5px 8px;border-radius:8px;font-size:.81rem;text-align:left}
+.muscle-name{margin:3px 4px 2px 0}
+.map-date button.muscle-selected,.muscle-name.muscle-selected{border-color:#caf29b;color:#e5ffbd;background:#365835}
+.change-exercise{display:flex;align-items:center;gap:8px;margin:7px 0 11px;background:#203d30;border-color:#48765c;color:#dbf8e3}
+.swap-locked{display:block;margin-block:8px;color:#bad0c1}
+.swap-list{display:grid;gap:6px}
+.swap-choice{display:grid;grid-template-columns:65px minmax(0,1fr) 18px;align-items:center;gap:8px;text-align:left;background:#133428;border-color:#335c4c}
+.swap-choice .exercise-art{width:100%;height:auto;max-height:62px;object-fit:contain}
+.swap-choice small{display:block;margin-top:5px;color:#c3dfcf}
+.exercise-sequence{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:10px 0}
+.exercise-sequence figure{margin:0;background:#112e24;border:1px solid #32594b;border-radius:8px;overflow:hidden}
+.exercise-sequence img{width:100%;display:block}
+.exercise-sequence figcaption{padding:5px 8px;font-size:.79rem}
+@media(min-width:740px){
+.dashboard{grid-template-columns:1.4fr 1fr;align-items:start}
+.session-card{grid-column:1/-1}
+}
+@media(max-width:450px){.week-grid{gap:3px}.session-controls select{font-size:.83rem;padding-inline:3px}.session-controls{gap:4px}.session-head{min-height:113px}}
+.draft-actions{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+.draft-actions .primary{grid-column:1/-1}
+.calendar-labels{margin-top:14px;text-align:center}
+.calendar-grid{margin-top:5px}
+.calendar-grid .week-day{align-content:start;min-height:60px;width:100%;font-size:.87rem}
+.calendar-grid .week-day[aria-pressed=true]{border-color:#d1f6b2;background:#234b39}
+.month-card{grid-column:1/-1}
+.month-card .dash-heading span{text-transform:capitalize}
+.month-grid .week-day{min-height:54px}
+.plan-mark{display:grid;place-items:center;min-width:16px;height:17px;border-radius:4px;padding:0 3px;color:#0b2117;font-size:.67rem;font-weight:800;background:#c9f39d}
+.plan-B{background:#9cd8bf}.plan-C{background:#b4dce6}.plan-D{background:#e5cf93}.plan-E{background:#a7c7f7}
+.calendar-detail:not(:empty){border-top:1px solid #335744;padding-top:12px;margin-top:12px;font-size:.85rem}
+.calendar-detail ul{margin:.5rem 0 0;padding-inline-start:1.2rem}
+.calendar-detail p{margin:.5rem 0 0}
+.anatomy-map.weekly-map{max-width:320px;background:radial-gradient(ellipse at center,#1d4b3b 0,transparent 71%)}
+.weekly-map .map-body{stroke:#8cb7a5;fill:#21463a}
+.weekly-map .map-inactive{fill:#315a4b}
+.weekly-map .map-region.worked-1,.swatch.worked-1{fill:#71a781;background:#71a781}
+.weekly-map .map-region.worked-2,.swatch.worked-2{fill:#a1db87;background:#a1db87}
+.weekly-map .map-region.worked-3,.swatch.worked-3{fill:#d7ff9f;background:#d7ff9f}
+.muscle-legend{display:flex;justify-content:center;gap:14px;flex-wrap:wrap;font-size:.78rem;color:#c1ddcf;margin-top:14px}
+.map-date{flex-wrap:wrap}
+@media(min-width:740px){
+.dashboard .week-card{grid-column:1;grid-row:2}
+.dashboard .month-card{grid-column:1;grid-row:3}
+.dashboard .dash-map{grid-column:2;grid-row:2/span 2}
+}
+</style></head><body><header><img src="icon.png" alt="Logo"><div><h1>Richi’s Trainer</h1><small>v1.7</small></div></header><main id="app"></main><nav id="nav" aria-label="Navegación principal"></nav><dialog id="visualDialog" aria-label="Ficha del ejercicio"></dialog><dialog id="swapDialog" aria-labelledby="swapHeading"></dialog><script src="app.js"></script></body></html>
