@@ -1,4 +1,4 @@
-# Richi’s Trainer v1.8
+# Richi’s Trainer v1.9
 
 Cada rutina A–E propone una activación y dos movimientos de movilidad con acceso a sus fichas. Para entrenamiento de fuerza se añade una aproximación al primer ejercicio real del borrador. El bloque general dura unos 3 minutos en sesiones de 20 minutos y unos 5 en las demás.
 
