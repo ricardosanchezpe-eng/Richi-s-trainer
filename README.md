@@ -9,3 +9,6 @@ Prueba local: python -m http.server 8000, abrir http://localhost:8000. El archiv
 
 ## v1.1
 Biblioteca ampliada, filtros, favoritos, bloqueos, variedad y etiquetas deportivas. Mantener misma URL y exportar JSON antes de actualizar. Conserva schema 1 y IDs originales. Cerrar todas las ventanas de la PWA para activar el nuevo service worker. Sin nube ni API todavía.
+
+## v1.2
+Miniaturas SVG locales por patrón de movimiento, ampliables; variantes similares comparten esquemas. Sin cambios en IDs ni almacenamiento. Exportar JSON antes de actualizar.
