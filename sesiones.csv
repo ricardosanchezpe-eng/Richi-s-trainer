@@ -1,0 +1,181 @@
+semana;plan;entorno;minutos;estimacion;duracion_sintetica;series;moderada;omision;ejercicios
+1;A;gym;45;40;38;15;0;;bench row pull face lib_064
+1;B;gym;45;35;38;14;1;;press legcurl lib_085 soleus abd tib dead
+1;C;gym;30;24;28;8;1;;chin lib_044 incline lib_143
+1;D;gym;45;40;35;16;0;;rdl hip lib_086 lib_129 lib_114 lib_134
+2;A;gym;60;52;52;21;0;;bench row lib_053 lib_067 pull lib_073 lib_135 lib_060
+2;B;gym;45;35;37;14;1;;press legcurl lib_090 lib_115 lib_122 lib_108 lib_136
+2;C;gym;20;15;14;4;1;;chin lib_044
+2;D;gym;45;42;45;16;0;;rdl hip lib_086 lib_129 lib_114 lib_066
+3;T1;gym;30;21;24;6;1;;press bench row
+3;T2;gym;45;40;35;13;0;;lib_148 rdl chin lib_044 lib_085
+3;T3;gym;45;39;39;13;0;time;hip row soleus lib_072 incline
+4;A;gym;60;55;58;21;0;;bench row lib_066 lib_054 lib_137 pull v30_suitcase lib_074
+4;B;gym;45;38;36;14;1;;press legcurl lib_084 dead lib_123 lib_115 lib_112
+4;C;gym;30;23;25;8;1;;chin lib_044 lib_011 lib_075
+4;D;gym;45;40;46;14;0;;rdl hip lib_086 lib_131 lib_116
+5;A1;home;20;15;13;6;1;;lib_082 lib_003 lib_030
+5;B1;home;45;40;40;18;0;;lib_094 lib_043 lib_049 lib_077 lib_129 lib_085 lib_013
+6;A;gym;45;39;41;13;0;;bench row lib_033 lib_065
+6;B;gym;45;40;38;14;0;;press legcurl lib_116 lib_096 lib_125
+6;C;gym;30;27;29;8;0;;chin lib_044 lib_150 lib_011
+6;D;gym;45;42;48;15;0;;rdl hip lib_130 lib_085 lib_133 lib_132
+7;T1;hotel;60;48;42;17;0;time;lib_081 lib_002 lib_023 lib_065 lib_119 lib_056 lib_113
+7;T2;hotel;45;34;34;12;1;pain;lib_092 lib_045 lib_083 lib_117 lib_135 lib_077
+7;T3;hotel;20;18;19;6;0;;lib_101 lib_023 lib_012
+8;A;gym;45;42;40;15;0;;bench row lib_033 face lib_068
+8;B;gym;30;23;25;6;1;;press legcurl lib_103
+8;C;gym;45;36;41;14;1;;chin lib_044 lib_143 lib_011 lib_072 lib_021 lat
+8;D;gym;45;33;29;10;1;;rdl hip lib_119 lib_085 lib_128
+9;A;gym;60;51;51;21;0;;bench row lib_064 lib_033 lib_053 lib_135 pallof lib_073
+9;B;gym;45;40;42;14;0;;press legcurl lib_090 lib_122 soleus
+9;C;gym;30;25;24;8;0;;chin lib_044 lib_011 lib_021
+9;D;gym;45;40;43;14;0;;rdl hip lib_085 dead lib_114
+10;A;gym;20;18;21;4;0;time;bench row
+10;B;gym;45;38;33;14;1;;press legcurl lib_090 lib_115 v30_suitcase abd lib_136
+10;C;gym;45;38;38;14;1;;chin lib_044 lib_012 lib_067 lib_145 lib_074 lib_022
+10;D;gym;45;39;41;14;0;;rdl hip lib_080 lib_129 lib_114
+11;A1;gym;30;27;26;9;0;;press bench row legcurl lib_129
+11;B1;gym;45;41;44;15;0;;lib_149 rdl chin lib_044 lib_114 incline
+12;A;gym;60;54;62;21;0;;bench row lib_035 lib_066 lib_055 lib_137 lib_133 lib_075
+12;B;gym;45;41;36;15;0;;press legcurl lib_084 lib_125 lib_108 lib_115
+12;C;gym;20;18;18;6;0;;chin lib_044 lib_012
+12;D;gym;45;40;42;13;0;;rdl hip lib_150 lib_080 lib_131
+13;T1;gym;30;24;23;7;1;;press bench row lib_074
+13;T2;gym;45;38;41;12;1;time;rdl chin lib_044 lib_115 lib_086 lib_075
+13;T3;gym;45;41;47;15;0;;hip row lib_131 incline lib_116
+14;A;gym;60;54;48;15;0;pain;bench v30_suitcase face lib_065 lib_035 lib_132
+14;B;gym;45;34;34;12;1;;press legcurl lib_096 lib_119 lib_112 lib_113
+14;C;gym;30;25;26;8;1;;chin lib_044 lib_012 lib_022
+14;D;gym;45;42;40;15;0;;rdl hip lib_080 lib_143 lib_130 soleus
+15;A;gym;20;18;19;6;0;;bench row lib_068
+15;B;gym;45;41;47;14;0;;press legcurl lib_103 lib_122 lib_119
+15;C;gym;45;41;36;16;0;;lib_149 chin lib_044 lib_001 lib_073 lib_053
+15;D;gym;45;42;42;15;0;;rdl hip lib_128 lib_089 lib_135 lib_144
+16;T1;gym;30;25;26;8;0;;press bench row legcurl
+16;T2;gym;45;36;34;12;1;time;rdl chin lib_044 lib_116 lib_085 abd
+16;T3;gym;60;53;57;21;0;;hip row lib_130 lib_065 lib_011 lib_055 lib_119 lib_062
+17;A;gym;45;40;46;15;0;;bench row lib_133 lib_041 lib_064
+17;B;gym;20;15;13;4;1;;press legcurl
+17;C;gym;45;37;37;14;1;;chin lib_044 lib_001 lib_074 lib_145 lib_025 lib_067
+17;D;gym;30;27;28;10;0;;rdl hip lib_089 dead soleus
+18;A1;home;45;40;38;18;0;;lib_082 lib_003 lib_030 lib_130 lib_117 lib_132 lib_071
+18;B1;home;45;40;43;17;0;;lib_094 lib_043 lib_049 lib_085 lib_013 lib_118
+19;A;gym;60;54;62;21;0;;bench row lib_041 lib_067 lib_136 lib_075 lib_133 lib_055
+19;B;gym;45;36;32;14;1;;press legcurl lib_090 lib_125 lib_114 lib_112 lib_129
+19;C;gym;30;25;25;8;1;;chin lib_044 lib_001 lib_150
+19;D;gym;45;33;35;10;1;time;rdl hip lib_089 lib_115 lib_131
+20;T1;hotel;20;18;17;6;0;;lib_081 lib_002 lib_023
+20;T2;hotel;45;33;36;13;1;;lib_092 lib_040 lib_045 lib_077 lib_083 lib_134 lib_116
+20;T3;hotel;45;39;45;11;0;pain;lib_101 lib_013 lib_065 lib_119
+21;A;gym;45;36;32;14;1;;bench row pull face lib_066 lib_137 lib_135
+21;B;gym;30;22;22;6;1;;press legcurl lib_084
+21;C;gym;45;41;43;16;0;;lib_148 chin lib_044 incline lib_143 lib_024
+21;D;gym;60;56;53;20;0;;rdl hip lib_086 lib_131 lib_115 lib_134 lib_132
+22;A;gym;45;41;44;15;0;;bench row lib_065 lib_040 lib_053
+22;B;gym;20;15;17;4;1;;press legcurl
+22;C;gym;45;38;33;14;1;;chin lib_044 incline lib_073 lib_024 lib_054 lib_060
+22;D;gym;30;27;27;8;0;time;rdl hip lib_116 lib_086
+23;A;gym;45;40;42;15;0;;bench row lib_040 lib_068 lib_113
+23;B;gym;45;36;34;14;1;;press legcurl lib_103 lib_130 lib_123 lib_119 pallof
+23;C;gym;60;44;48;16;1;;chin lib_044 incline lib_145 lib_074 lib_061 lib_024 lib_064
+23;D;gym;45;39;45;14;0;;rdl hip lib_086 lib_128 soleus
+24;A1;gym;30;26;23;9;0;;press bench row legcurl lib_130
+24;B1;gym;45;42;42;15;0;;lib_149 rdl chin lib_044 lib_116 lib_085
+25;A;gym;20;18;19;6;0;;bench row pull
+25;B;gym;45;33;31;12;1;;press legcurl lib_090 lib_125 soleus dead
+25;C;gym;45;36;39;14;1;;chin lib_044 lib_011 lib_150 unirow lib_075 lib_062
+25;D;gym;45;39;45;14;0;;rdl hip lib_085 lib_129 lib_114
+26;T1;gym;30;28;25;8;0;time;press bench row legcurl
+26;T2;gym;45;36;36;12;1;;rdl chin lib_044 lib_080 lib_135 lib_112
+26;T3;gym;60;54;57;21;0;;hip row soleus lib_011 lib_053 dead lib_064 lib_060
+27;A;gym;45;39;37;13;0;;bench row lib_067 pull
+27;B;gym;20;19;21;4;0;pain;press lib_136
+27;C;gym;45;41;47;16;0;;lib_148 chin lib_044 lib_012 lib_143 lib_072
+27;D;gym;30;28;25;10;0;;rdl hip lib_085 lib_114 lib_129
+28;A;gym;45;39;39;13;0;;bench row lib_066 pull
+28;B;gym;45;35;37;12;1;;press legcurl lib_084 lib_122 lib_115 lib_135
+28;C;gym;60;45;43;16;1;;chin lib_044 lib_011 lib_073 lib_144 unirow lib_060 lib_053
+28;D;gym;45;41;44;14;0;;rdl hip lib_085 lib_131 lib_116
+29;T1;gym;30;24;28;6;1;time;press bench row
+29;T2;gym;45;34;30;12;1;;rdl chin lib_044 lib_080 abd lib_114
+29;T3;gym;20;19;19;6;0;;hip row lib_012
+30;A;gym;45;39;41;13;0;;bench row lib_065 lib_033
+30;B;gym;45;42;40;15;0;;press legcurl lib_096 lib_130 lib_123 v30_suitcase
+30;C;gym;45;34;37;12;1;;chin lib_044 lib_001 lib_145 lib_074 lib_061
+30;D;gym;30;28;32;10;0;;rdl hip lib_080 lib_116 lib_068
+31;A1;home;45;39;34;18;0;;lib_082 lib_003 lib_030 lib_129 lib_117 lib_132 lib_077
+31;B1;home;60;49;49;22;0;;lib_094 lib_043 lib_049 lib_083 lib_005 lib_118 lib_113 lib_078
+32;A;gym;45;41;43;15;0;;bench row lib_033 lib_068 pallof
+32;B;gym;20;16;15;4;1;;press legcurl
+32;C;gym;45;37;40;12;1;time;chin lib_044 lib_150 lib_012 lib_075 lib_021
+32;D;gym;30;28;32;10;0;;rdl hip lib_119 lib_080 lib_064
+33;T1;hotel;45;41;36;16;0;;lib_081 lib_002 lib_023 lib_118 lib_113 lib_056
+33;T2;hotel;45;41;41;17;0;;lib_092 lib_040 lib_045 lib_082 lib_116 v30_suitcase
+33;T3;hotel;60;52;55;21;0;;lib_101 lib_023 lib_065 lib_005 lib_096 lib_128 lib_119 lib_059
+34;A;gym;45;42;40;11;0;pain;bench lib_064 face lib_033
+34;B;gym;30;24;26;8;1;;press legcurl lib_085 tib
+34;C;gym;45;37;43;14;1;;chin lib_044 lib_143 lib_012 lib_072 lib_021 lib_053
+34;D;gym;20;19;17;6;0;;rdl hip pallof
+35;A;gym;45;40;40;13;0;;bench row lib_035 lib_067
+35;B;gym;45;37;39;14;1;;press legcurl lib_090 lib_114 abd lib_122 lib_129
+35;C;gym;45;38;36;12;1;time;chin lib_044 lib_001 lib_073 lib_022 lib_060
+35;D;gym;30;26;28;8;0;;rdl hip lib_144 lib_089
+36;A;gym;45;31;36;10;1;;bench row lib_054 lib_066 lib_035
+36;B;gym;60;53;47;19;0;;press legcurl lib_115 lib_084 lib_131 lib_123 lib_137
+36;C;gym;45;40;40;14;0;;lib_148 chin lib_044 lib_001 lib_022
+36;D;gym;20;18;19;6;0;;rdl hip lib_089
+37;A1;gym;45;37;35;14;1;;press bench row legcurl dead lib_073 lib_064
+37;B1;gym;30;27;29;9;0;;rdl chin lib_044 soleus lib_011
+38;A;gym;45;41;47;14;0;;bench row lib_065 lib_055 lib_133
+38;B;gym;45;38;33;14;1;;press legcurl lib_096 lib_112 lib_125 lib_116 lib_130
+38;C;gym;60;42;42;16;1;;chin lib_044 lib_150 lib_001 lib_075 lib_022 lib_068 lib_062
+38;D;gym;45;40;42;11;0;time;rdl hip lib_089 lib_128
+39;T1;gym;30;26;25;8;0;;press bench row legcurl
+39;T2;gym;45;41;44;14;0;;lib_148 rdl chin lib_044 lib_116 lib_080
+39;T3;gym;20;19;22;6;0;;hip row lib_012
+40;A;gym;45;42;37;15;0;;bench row lib_041 lib_068 lat
+40;B;gym;45;36;36;14;1;;press legcurl tib lib_103 lib_119 lib_113 lib_134
+40;C;gym;45;37;39;12;1;pain;chin incline lib_072 lib_143 lib_025 lib_060
+40;D;gym;30;28;27;10;0;;rdl hip lib_086 soleus lib_135
+41;A;gym;45;40;43;15;0;;bench row lib_053 lib_041 lib_064
+41;B;gym;60;42;48;16;1;;press legcurl lib_085 lib_114 dead lib_122 pallof v30_suitcase
+41;C;gym;45;34;30;12;1;;chin lib_044 incline lib_073 lib_025 lib_067
+41;D;gym;20;19;19;4;0;time;rdl hip
+42;T1;gym;45;41;43;15;0;;press bench row legcurl lib_119
+42;T2;gym;30;27;26;9;0;;rdl chin lib_044 lib_128 lib_089
+42;T3;gym;45;41;44;16;0;;hip row lib_068 lib_001 dead soleus
+43;A;gym;45;40;46;14;0;;bench row lib_054 lib_067 lib_041
+43;B;gym;60;44;39;16;1;;press legcurl lib_090 lib_123 lib_136 lib_112 lib_114 v30_suitcase
+43;C;gym;45;35;35;12;1;;chin lib_044 lib_145 incline lib_074 lib_066
+43;D;gym;30;28;29;10;0;;rdl hip lib_086 lib_129 lib_115
+44;A1;home;45;40;38;18;0;;lib_082 lib_003 lib_030 lib_130 lib_056 lib_117 lib_077
+44;B1;home;20;18;19;8;0;;lib_094 lib_043 lib_049 lib_013
+45;A;gym;45;38;44;14;1;;bench row lib_040 lib_066 lib_137 lib_133 lib_075
+45;B;gym;45;40;35;12;0;time;press legcurl lib_084 lib_115
+45;C;gym;45;40;40;14;0;;lib_149 chin lib_044 lib_011 lib_150
+45;D;gym;30;26;27;8;0;;rdl hip lib_085 lib_131
+46;T1;hotel;45;41;39;16;0;;lib_081 lib_002 lib_023 lib_132 lib_117 lib_065
+46;T2;hotel;60;41;44;16;1;;lib_092 lib_040 lib_045 lib_083 lib_118 lib_110 lib_134 lib_077
+46;T3;hotel;45;39;45;15;0;;lib_101 lib_023 lib_012 lib_096 lib_116
+47;A;gym;20;19;17;6;0;;bench row lat
+47;B;gym;45;34;34;10;1;pain;press lib_103 tib lib_119 lib_135
+47;C;gym;30;25;26;8;1;;chin lib_044 lib_143 lib_011
+47;D;gym;45;39;37;13;0;;rdl hip lib_085 lib_130 lib_132
+48;A;gym;45;40;43;14;0;;bench row lib_053 lib_068 lib_040
+48;B;gym;60;54;62;19;0;time;press legcurl lib_119 lib_103 lib_122 lib_135 lib_112
+48;C;gym;45;39;34;14;0;;lib_149 chin lib_044 lib_011 lib_024
+48;D;gym;30;26;26;8;0;;rdl hip lib_128 lib_085
+49;A;gym;45;41;43;15;0;;bench row pull lib_064 lib_054
+49;B;gym;20;15;14;4;1;;press legcurl
+49;C;gym;45;35;38;12;1;;chin lib_044 lib_145 lib_012 lib_074 unirow
+49;D;gym;45;42;48;15;0;;rdl hip soleus lib_080 dead v30_suitcase
+50;A1;gym;45;39;34;13;0;;press bench row legcurl lib_131
+50;B1;gym;30;27;27;9;0;;rdl chin lib_044 lib_115 lib_080
+51;A;gym;45;39;41;13;0;;bench row lib_067 pull
+51;B;gym;60;51;48;21;0;;press legcurl lib_090 lib_125 lib_114 lib_108 lib_129 lib_136
+51;C;gym;45;39;42;10;0;time;lib_149 chin lib_044 lib_150
+51;D;gym;20;18;21;6;0;;rdl hip lib_080
+52;T1;gym;45;40;35;14;0;;press bench row legcurl lib_115
+52;T2;gym;30;25;25;8;1;;rdl chin lib_044 lib_089
+52;T3;gym;45;34;36;13;1;;hip row lib_067 lib_129 lib_001 lib_055 lib_114

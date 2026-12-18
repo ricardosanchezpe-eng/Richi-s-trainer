@@ -1,25 +1,19 @@
-# Richi’s Trainer v3.0
+# Richi’s Trainer 4.1 · Candidata para pruebas
 
-## Actualizar la aplicación de tu iPhone
+## Cómo probarla
+La demo HTML usa otra base de datos. Descárgala y ábrela en un navegador que permita ejecutar JavaScript local. Puedes probarla con datos ficticios. El historial de la demo no se transfiere automáticamente a la app. La demo no registra un servicio de caché.
 
-1. Descomprime `Richis-Trainer-v3.0.zip`. En el repositorio y la rama que ya sirven tu GitHub Pages, sube estos archivos a la **misma carpeta de publicación**. `index.html`, `app.js`, `sw.js`, `manifest.json` y los tres iconos deben quedar juntos. Conserva cualquier otro archivo propio del repositorio.
-2. Espera a que termine el despliegue. Conserva exactamente la URL HTTPS habitual, incluido el subdirectorio. Conserva también la app instalada y sus datos de Safari.
-3. En el iPhone, abre la app instalada con conexión. Si sigue apareciendo la versión anterior, ciérrala, cierra las pestañas abiertas de esa misma app y vuelve a abrirla. El actualizador instala todos los recursos nuevos antes de sustituir la caché anterior.
-4. Abre Ajustes y comprueba que aparece **v3.0**. En Progreso comprueba el historial y los ajustes que utilizabas. Una exportación JSON previa es opcional. Al conservar el mismo origen, la migración ocurre durante el arranque.
-5. Para una instalación nueva, abre la URL publicada en Safari y usa **Compartir → Añadir a pantalla de inicio**. Abre la app una vez con conexión para descargar los recursos offline.
+En Ajustes, el icono superior derecho, se elige entre Lima, Océano y Compacto. En Inicio elige la rotación, la sesión y el tiempo. En una serie, A identifica una aproximación. Abre Detalles para registrar molestias, lado y zona. Pulsa el reloj de descanso para pararlo. Al marcar una serie se bloquean sus cifras. Desmárcala para corregirlas. El RIR vacío significa que se desconoce. En remo, usa minutos, metros y esfuerzo opcional. En la sesión E, registra el bloque de cardio una sola vez.
 
-El HTML de previsualización es un archivo autocontenido para probar el diseño y los flujos. Su almacenamiento es independiente del de la app publicada. Para probar con datos en el HTML, importa una copia JSON desde Ajustes.
+## Actualización conservando los datos
+1. Para la prueba inicial utiliza la demo. Conserva el ZIP anterior. Una exportación JSON separada es una protección adicional. Nunca publiques una copia de tu historial en GitHub.
+2. Para actualizar la PWA, publica los archivos de este ZIP juntos en la misma rama y carpeta que sirven tu página actual. La raíz de publicación debe contener index.html, sw.js, los scripts, los iconos, trainer.css y manifest.json. Los archivos .md, .csv y .cjs son opcionales. No publiques copias de seguridad personales. El antiguo app.js queda sin uso.
+3. Mantén la URL, el navegador y la instalación del iPhone. No elimines la app ni borres los datos locales. Con conexión, abre la app, cierra las ventanas de la versión anterior y vuelve a entrar. Comprueba en Ajustes la versión 4.1 y en Progreso la última sesión. Si el historial parece vacío, evita registrar o importar datos hasta comprobar la URL y la versión.
+4. Si el almacenamiento lo permite se guarda una copia local del estado anterior al primer cambio en v4.1. Puede descargarse desde Ajustes. Se mantienen la base richis-trainer, el almacén state, la clave richis-trainer-data y el esquema 2. Copias locales y app comparten dispositivo y pueden perderse juntas.
+5. Con el historial comprobado, inicia una prueba, ciérrala y vuelve a abrirla en modo avión. Comprueba que se recupera el borrador y que se muestran las ilustraciones. Descarta la prueba. Para volver a la versión anterior, publica el paquete anterior en la misma ubicación y vuelve a abrir con conexión. La v3 no muestra todos los nuevos campos.
 
-## Datos y funcionamiento local
+## Planificación
 
-La v3.0 utiliza la misma base de datos `richis-trainer`, el almacén `state` y la clave `richis-trainer-data` tanto en IndexedDB como en localStorage. La migración del esquema 1 al 2 conserva los identificadores, las variantes, el histórico, el borrador y los campos desconocidos. Si encuentra dos copias válidas, prioriza la más reciente. Una copia vacía queda por detrás de otra con historial o borrador. El CSV mantiene las columnas anteriores y añade campos de carga y seguimiento. El JSON previo se puede recuperar desde Ajustes.
+Selecciona 2, 3 o 4 sesiones y el tiempo del que dispones. En Ver plan puedes consultar el motivo de la selección. Los ejercicios de referencia se mantienen en gimnasio y los complementos rotan entre sesiones completadas. En Ajustes puedes desactivar los lanzamientos. En Progreso verás la distribución muscular y los patrones. Consulta el informe adjunto para ver el alcance y las pruebas.
 
-El ZIP contiene únicamente recursos de la app. Cada instalación guarda el entrenamiento en el almacenamiento de su navegador. La app funciona en local y los informes se calculan en el dispositivo.
-
-## Novedades
-
-- Rotaciones A–D, T1–T3 y A1/B1, con turnos independientes y elección libre. E sigue disponible. Z usa la actividad de los últimos 7 días y R añade un complemento de rodilla fuera de la rotación.
-- Duración real, últimas cargas y series de aproximación editables. Quitar un ejercicio mantiene sus registros si ya se había empezado. La carga efectiva estimada se muestra cuando existe una referencia de peso corporal.
-- Sesiones de 20, 30, 45 y 60 min. Solo las de 20 y 30 min ofrecen superseries compatibles y activadas por el usuario.
-- Progreso reúne constancia, fuerza, cobertura, deporte, tolerancia, calendario, informe y fatiga. El mapa existente admite ventanas de 7, 14 y 28 días.
-- La biblioteca cuenta con 210 fichas, seis de ellas nuevas en esta versión.
+La demo tiene su propio almacenamiento, separado del instalado. El proyecto de GitHub conserva las claves de la versión anterior. Si tienes un borrador, se respeta su contenido original y la programación nueva empieza en la siguiente sesión. La copia local previa a la actualización depende del espacio disponible.

@@ -1,6 +1,6 @@
-const CACHE = 'richis-shell-v3.0.0';
+const CACHE = 'richis-shell-v4.1.0';
 const ROOT = new URL('./', self.location);
-const ASSETS = ['index.html', 'app.js', 'manifest.json', 'icon.png', 'icon-192.png', 'icon-512.png'];
+const ASSETS = ["index.html", "analysis.js", "boot.js", "calendar.js", "catalog.js", "coach.js", "icon-192.png", "icon-512.png", "icon.png", "illustrations.js", "library.js", "manifest.json", "mobile.js", "navigation.js", "planner.js", "plans.js", "progress.js", "session.js", "settings.js", "storage.js", "trainer.css", "training.js"];
 const assetURLs = ASSETS.map(file => new URL(file, ROOT).href);
 const entry = assetURLs[0];
 
